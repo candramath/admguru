@@ -305,6 +305,41 @@
       border-color: #9B7EDE;
       box-shadow: inset 2px 2px 5px rgba(155, 126, 222, 0.12), 0 0 0 3px rgba(155, 126, 222, 0.20);
     }
+
+    /* === Posisi menu mobile: bawah / kiri atas / kanan atas === */
+    #mobile-nav { transition: transform 0.32s cubic-bezier(0.34, 1.2, 0.64, 1); }
+    #mobile-nav .nav-btn-mob { color: #FFFFFF; }
+    #mobile-nav .nav-btn-mob.clay-nav-active { background-color: #FFFEFC; color: #8666D6; }
+    @media (max-width: 767px) {
+      body[data-menu-pos="kiri-atas"] header { padding-left: 72px; }
+      body[data-menu-pos="kanan-atas"] header { padding-right: 72px; }
+      body[data-menu-pos="kiri-atas"] #content-scroll,
+      body[data-menu-pos="kanan-atas"] #content-scroll { padding-bottom: 2rem; }
+      body[data-menu-pos="kiri-atas"] #mobile-nav .nav-btn-mob,
+      body[data-menu-pos="kanan-atas"] #mobile-nav .nav-btn-mob {
+        flex-direction: row; justify-content: flex-start; gap: 12px;
+        width: 100%; padding: 12px 16px; font-size: 14px; border-radius: 16px;
+      }
+      body[data-menu-pos="kiri-atas"] #mobile-nav .nav-btn-mob i,
+      body[data-menu-pos="kanan-atas"] #mobile-nav .nav-btn-mob i { font-size: 20px; }
+    }
+
+    /* === Mobile friendly: semua menu === */
+    @media (max-width: 767px) {
+      html, body { overflow-x: hidden; }
+      img, svg, canvas { max-width: 100%; }
+      #page-title { font-size: 1.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .clay-card, .clay-card-sage, .clay-card-peach, .clay-card-butter, .clay-card-sky { border-radius: 1.35rem; }
+      .overflow-x-auto, .overflow-auto { -webkit-overflow-scrolling: touch; max-width: 100%; }
+      table th, table td { padding-left: 0.55rem; padding-right: 0.55rem; font-size: 0.75rem; }
+      input, select, textarea { font-size: 16px !important; }
+      button, label[for="set-logo-file"] { min-height: 40px; }
+      #mobile-nav .nav-btn-mob { min-height: 44px; }
+      #modal-backdrop { padding: 0.75rem; align-items: flex-start; }
+      #modal-backdrop > div { max-height: calc(100dvh - 1.5rem); overflow-y: auto; margin-top: auto; margin-bottom: auto; }
+      #toast-container { left: 1rem; right: 1rem; }
+      #toast-container > div { width: 100%; }
+    }
   </style>
 </head>
 <body>
@@ -1138,6 +1173,37 @@
                 </div>
               </div>
 
+              <div class="pt-2 border-t border-stone-200/70">
+                <label class="block text-xs font-bold text-clay-textBody mb-1">Posisi Menu <span class="font-normal text-clay-textMuted">(Khusus Mobile / HP)</span></label>
+                <div class="grid grid-cols-3 gap-2.5">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="set-menu-position" value="kiri-atas" class="peer sr-only" onchange="window.previewMenuPosition(this.value)" />
+                    <span class="flex flex-col items-center gap-1.5 rounded-2xl border-2 border-stone-200/80 bg-[#F6F1FA] px-2 py-3 text-center transition-all peer-checked:border-[#9B7EDE] peer-checked:bg-[#E9E2FB]">
+                      <i class="ph-fill ph-list text-xl text-clay-teal"></i>
+                      <span class="text-xs font-extrabold text-clay-textMain">Kiri Atas</span>
+                      <span class="text-[10px] leading-tight text-clay-textMuted">Garis 3 di kiri atas, menu meluncur dari kiri</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="set-menu-position" value="bawah" class="peer sr-only" onchange="window.previewMenuPosition(this.value)" />
+                    <span class="flex flex-col items-center gap-1.5 rounded-2xl border-2 border-stone-200/80 bg-[#F6F1FA] px-2 py-3 text-center transition-all peer-checked:border-[#9B7EDE] peer-checked:bg-[#E9E2FB]">
+                      <i class="ph-fill ph-rows text-xl text-clay-teal"></i>
+                      <span class="text-xs font-extrabold text-clay-textMain">Bawah</span>
+                      <span class="text-[10px] leading-tight text-clay-textMuted">Menu melayang di bagian bawah layar</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="set-menu-position" value="kanan-atas" class="peer sr-only" onchange="window.previewMenuPosition(this.value)" />
+                    <span class="flex flex-col items-center gap-1.5 rounded-2xl border-2 border-stone-200/80 bg-[#F6F1FA] px-2 py-3 text-center transition-all peer-checked:border-[#9B7EDE] peer-checked:bg-[#E9E2FB]">
+                      <i class="ph-fill ph-list text-xl text-clay-teal"></i>
+                      <span class="text-xs font-extrabold text-clay-textMain">Kanan Atas</span>
+                      <span class="text-[10px] leading-tight text-clay-textMuted">Garis 3 di kanan atas, menu meluncur dari kanan</span>
+                    </span>
+                  </label>
+                </div>
+                <p class="text-[11px] text-clay-textMuted mt-1.5">Klik pilihan untuk melihat langsung di HP, lalu klik Simpan Pengaturan agar berlaku untuk semua akun. Di desktop menu tetap di sidebar kiri.</p>
+              </div>
+
               <div class="flex justify-end pt-4">
                 <button type="submit" class="clay-btn-primary px-6 py-3 text-xs sm:text-sm font-bold flex items-center gap-2">
                   <i class="ph-fill ph-floppy-disk text-lg"></i>
@@ -1151,8 +1217,14 @@
       </div>
     </main>
 
-    <!-- MOBILE FLOATING BOTTOM NAVIGATION BAR -->
-    <nav class="md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-full px-2 py-2 flex items-center justify-around shadow-xl border border-white/70 overflow-x-auto">
+    <!-- Tombol garis 3 (mode menu kiri atas / kanan atas, khusus mobile) -->
+    <button id="mobile-menu-toggle" type="button" onclick="window.toggleMobileMenu()" title="Menu" class="hidden md:!hidden fixed top-3 left-3 z-[60] w-11 h-11 rounded-2xl clay-btn-primary items-center justify-center shadow-xl">
+      <i id="mobile-menu-toggle-icon" class="ph-bold ph-list text-xl"></i>
+    </button>
+    <div id="mobile-nav-overlay" onclick="window.closeMobileMenu()" class="hidden fixed inset-0 z-30 bg-stone-900/35 backdrop-blur-[2px] md:hidden"></div>
+
+    <!-- MOBILE NAVIGATION (posisi mengikuti Pengaturan) -->
+    <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-full px-2 py-2 flex items-center justify-around shadow-xl border border-white/70 overflow-x-auto">
       <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-bold clay-nav-active shrink-0">
         <i class="ph-fill ph-house text-lg"></i>
         <span>Beranda</span>
@@ -1334,7 +1406,7 @@
               <span id="import-preview-summary" class="text-xs font-extrabold text-emerald-700">0 baris data siswa siap diimpor</span>
               <button type="button" onclick="window.resetImportSiswaModal()" class="text-[11px] font-bold text-red-600 hover:underline">Reset File</button>
             </div>
-            <div class="max-h-52 overflow-y-auto rounded-2xl border border-stone-200/80">
+            <div class="max-h-52 overflow-auto rounded-2xl border border-stone-200/80">
               <table class="w-full text-left border-collapse">
                 <thead class="sticky top-0 bg-[#F3EEFA] text-clay-textBody text-[10px] font-extrabold uppercase">
                   <tr>
@@ -1595,6 +1667,7 @@
         schoolName: 'SMA Negeri 1 EduClay',
         schoolLogo: '',
         schoolAddress: 'Jl. Pendidikan No. 45, Kota Cerdas - Telp: (021) 555-0192',
+        menuPosition: 'bawah',
         principalName: 'Dr. H. Hendra Wijaya, M.Pd.',
         principalNip: '197508172000031002'
       }
@@ -1970,9 +2043,72 @@
       if (avatarSvg) avatarSvg.classList.add('hidden');
       const loginLogoImg = document.getElementById('login-school-logo');
       if (loginLogoImg) loginLogoImg.src = logoSrc;
+      applyMenuPosition(s.menuPosition || 'bawah');
     }
 
+    function applyMenuPosition(pos) {
+      if (!['bawah', 'kiri-atas', 'kanan-atas'].includes(pos)) pos = 'bawah';
+      document.body.dataset.menuPos = pos;
+      const nav = document.getElementById('mobile-nav');
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const overlay = document.getElementById('mobile-nav-overlay');
+      const icon = document.getElementById('mobile-menu-toggle-icon');
+      if (overlay) overlay.classList.add('hidden');
+      if (icon) icon.className = 'ph-bold ph-list text-xl';
+      if (nav) {
+        if (pos === 'bawah') {
+          nav.className = 'md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-full px-2 py-2 flex items-center justify-around shadow-xl border border-white/70 overflow-x-auto';
+        } else if (pos === 'kiri-atas') {
+          nav.className = 'md:hidden fixed top-0 left-0 bottom-0 z-40 clay-sidebar rounded-r-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-r border-white/70 overflow-y-auto -translate-x-full';
+        } else {
+          nav.className = 'md:hidden fixed top-0 right-0 bottom-0 z-40 clay-sidebar rounded-l-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-l border-white/70 overflow-y-auto translate-x-full';
+        }
+      }
+      if (toggle) {
+        if (pos === 'bawah') {
+          toggle.classList.add('hidden');
+          toggle.classList.remove('flex');
+        } else {
+          toggle.classList.remove('hidden');
+          toggle.classList.add('flex');
+          toggle.classList.toggle('left-3', pos === 'kiri-atas');
+          toggle.classList.toggle('right-3', pos === 'kanan-atas');
+        }
+      }
+    }
+
+    window.previewMenuPosition = function(pos) {
+      applyMenuPosition(pos);
+    };
+
+    window.toggleMobileMenu = function() {
+      const nav = document.getElementById('mobile-nav');
+      const overlay = document.getElementById('mobile-nav-overlay');
+      const icon = document.getElementById('mobile-menu-toggle-icon');
+      if (!nav) return;
+      const isOpen = !nav.classList.contains('-translate-x-full') && !nav.classList.contains('translate-x-full');
+      if (isOpen) {
+        window.closeMobileMenu();
+      } else {
+        nav.classList.remove('-translate-x-full', 'translate-x-full');
+        if (overlay) overlay.classList.remove('hidden');
+        if (icon) icon.className = 'ph-bold ph-x text-xl';
+      }
+    };
+
+    window.closeMobileMenu = function() {
+      const pos = document.body.dataset.menuPos || 'bawah';
+      const nav = document.getElementById('mobile-nav');
+      const overlay = document.getElementById('mobile-nav-overlay');
+      const icon = document.getElementById('mobile-menu-toggle-icon');
+      if (nav && pos === 'kiri-atas') nav.classList.add('-translate-x-full');
+      if (nav && pos === 'kanan-atas') nav.classList.add('translate-x-full');
+      if (overlay) overlay.classList.add('hidden');
+      if (icon) icon.className = 'ph-bold ph-list text-xl';
+    };
+
     window.navigate = function(viewName) {
+      window.closeMobileMenu();
       currentView = viewName;
       const views = ['dashboard', 'kelas', 'siswa', 'absen', 'nilai', 'jurnal', 'rapor', 'mapel', 'users', 'settings'];
       const titles = {
@@ -3146,6 +3282,8 @@
       document.getElementById('set-school-address').value = s.schoolAddress || '';
       document.getElementById('set-principal-name').value = s.principalName || '';
       document.getElementById('set-principal-nip').value = s.principalNip || '';
+      const pos = ['bawah', 'kiri-atas', 'kanan-atas'].includes(s.menuPosition) ? s.menuPosition : 'bawah';
+      document.querySelectorAll('input[name="set-menu-position"]').forEach(r => { r.checked = r.value === pos; });
     }
 
     function updateSchoolLogoPreview() {
@@ -3218,7 +3356,8 @@
         schoolLogo: pendingSchoolLogo !== null ? pendingSchoolLogo : document.getElementById('set-school-logo').value.trim(),
         schoolAddress: document.getElementById('set-school-address').value.trim(),
         principalName: document.getElementById('set-principal-name').value.trim(),
-        principalNip: document.getElementById('set-principal-nip').value.trim()
+        principalNip: document.getElementById('set-principal-nip').value.trim(),
+        menuPosition: document.querySelector('input[name="set-menu-position"]:checked')?.value || 'bawah'
       };
       state.settings = { ...state.settings, ...payload };
       applySettingsBranding();
