@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Aplikasi Administrasi Guru Modern</title>
+  <title>Aplikasi Administrasi Mengajar Guru</title>
 
   <meta name="theme-color" content="#FBF6F1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -346,6 +346,24 @@
       #content-scroll select.clay-input, #content-scroll input.clay-input { max-width: 100%; }
       #mobile-nav .nav-btn-mob i { font-size: 18px; }
       body[data-menu-pos="bawah"] #mobile-nav { overflow: visible; }
+
+      /* Menu mobile seperti versi web: ikon dalam kotak warna, rapat dengan tulisan */
+      #mobile-nav .nav-btn-mob i {
+        display: flex; align-items: center; justify-content: center;
+        width: 26px; height: 26px; border-radius: 9px; font-size: 15px;
+        background: rgba(255,255,255,0.28); color: #FFFFFF; flex-shrink: 0;
+      }
+      #mobile-nav .nav-btn-mob.clay-nav-active i { background: rgba(155,126,222,0.18); color: #8666D6; }
+      body[data-menu-pos="kiri-atas"] #mobile-nav .nav-btn-mob,
+      body[data-menu-pos="kanan-atas"] #mobile-nav .nav-btn-mob { text-align: left; }
+      body[data-menu-pos="kiri-atas"] #mobile-nav .nav-btn-mob span,
+      body[data-menu-pos="kanan-atas"] #mobile-nav .nav-btn-mob span {
+        width: auto; text-align: left; font-size: 14px;
+      }
+      body[data-menu-pos="kiri-atas"] #mobile-nav .nav-btn-mob i,
+      body[data-menu-pos="kanan-atas"] #mobile-nav .nav-btn-mob i {
+        width: 32px; height: 32px; border-radius: 11px; font-size: 18px;
+      }
     }
   </style>
 </head>
@@ -580,7 +598,7 @@
         </div>
       </header>
 
-      <div id="content-scroll" class="flex-1 overflow-y-auto px-3.5 sm:px-7 pb-44 md:pb-8 space-y-5 sm:space-y-6">
+      <div id="content-scroll" class="flex-1 overflow-y-auto px-3.5 sm:px-7 pb-28 md:pb-8 space-y-5 sm:space-y-6">
 
         <!-- VIEW 1: DASHBOARD -->
         <section id="view-dashboard" class="space-y-6">
@@ -1231,44 +1249,44 @@
     <div id="mobile-nav-overlay" onclick="window.closeMobileMenu()" class="hidden fixed inset-0 z-30 bg-stone-900/35 backdrop-blur-[2px] md:hidden"></div>
 
     <!-- MOBILE NAVIGATION (posisi mengikuti Pengaturan) -->
-    <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-[26px] px-2 py-2 flex flex-wrap items-stretch justify-center gap-1 shadow-xl border border-white/70">
-      <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-bold clay-nav-active">
+    <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-2 right-2 z-40 clay-sidebar rounded-full px-1.5 py-1.5 flex flex-nowrap items-stretch justify-center gap-0.5 shadow-xl border border-white/70">
+      <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-bold clay-nav-active">
         <i class="ph-fill ph-house text-lg"></i>
         <span class="w-full truncate text-center">Beranda</span>
       </button>
-      <button onclick="window.navigate('kelas')" data-nav="kelas" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button onclick="window.navigate('kelas')" data-nav="kelas" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-chalkboard text-lg"></i>
         <span class="w-full truncate text-center">Kelas</span>
       </button>
-      <button onclick="window.navigate('siswa')" data-nav="siswa" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button onclick="window.navigate('siswa')" data-nav="siswa" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-student text-lg"></i>
         <span class="w-full truncate text-center">Siswa</span>
       </button>
-      <button onclick="window.navigate('absen')" data-nav="absen" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button onclick="window.navigate('absen')" data-nav="absen" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-calendar-check text-lg"></i>
         <span class="w-full truncate text-center">Absen</span>
       </button>
-      <button onclick="window.navigate('nilai')" data-nav="nilai" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button onclick="window.navigate('nilai')" data-nav="nilai" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-exam text-lg"></i>
         <span class="w-full truncate text-center">Nilai</span>
       </button>
-      <button onclick="window.navigate('jurnal')" data-nav="jurnal" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button onclick="window.navigate('jurnal')" data-nav="jurnal" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-notebook text-lg"></i>
         <span class="w-full truncate text-center">Jurnal</span>
       </button>
-      <button id="nav-rapor-mobile" onclick="window.navigate('rapor')" data-nav="rapor" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button id="nav-rapor-mobile" onclick="window.navigate('rapor')" data-nav="rapor" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-scroll text-lg"></i>
         <span class="w-full truncate text-center">Rapor</span>
       </button>
-      <button id="nav-mapel-mobile" onclick="window.navigate('mapel')" data-nav="mapel" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button id="nav-mapel-mobile" onclick="window.navigate('mapel')" data-nav="mapel" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-books text-lg"></i>
         <span class="w-full truncate text-center">Mapel</span>
       </button>
-      <button id="nav-users-mobile" onclick="window.navigate('users')" data-nav="users" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button id="nav-users-mobile" onclick="window.navigate('users')" data-nav="users" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-users-three text-lg"></i>
         <span class="w-full truncate text-center">Akun</span>
       </button>
-      <button id="nav-settings-mobile" onclick="window.navigate('settings')" data-nav="settings" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
+      <button id="nav-settings-mobile" onclick="window.navigate('settings')" data-nav="settings" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-full text-[8px] leading-tight flex-1 basis-0 min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-gear-six text-lg"></i>
         <span class="w-full truncate text-center">Setelan</span>
       </button>
@@ -2066,7 +2084,7 @@
       if (icon) icon.className = 'ph-bold ph-list text-xl';
       if (nav) {
         if (pos === 'bawah') {
-          nav.className = 'md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-[26px] px-2 py-2 flex flex-wrap items-stretch justify-center gap-1 shadow-xl border border-white/70';
+          nav.className = 'md:hidden fixed bottom-3 left-2 right-2 z-40 clay-sidebar rounded-full px-1.5 py-1.5 flex flex-nowrap items-stretch justify-center gap-0.5 shadow-xl border border-white/70';
         } else if (pos === 'kiri-atas') {
           nav.className = 'md:hidden fixed top-0 left-0 bottom-0 z-40 clay-sidebar rounded-r-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-r border-white/70 overflow-y-auto -translate-x-full';
         } else {
