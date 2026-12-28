@@ -339,6 +339,13 @@
       #modal-backdrop > div { max-height: calc(100dvh - 1.5rem); overflow-y: auto; margin-top: auto; margin-bottom: auto; }
       #toast-container { left: 1rem; right: 1rem; }
       #toast-container > div { width: 100%; }
+
+      #content-scroll h2 { font-size: 1rem; line-height: 1.35; }
+      #content-scroll .clay-card, #content-scroll .clay-card-sage, #content-scroll .clay-card-peach,
+      #content-scroll .clay-card-butter, #content-scroll .clay-card-sky { padding: 1rem !important; }
+      #content-scroll select.clay-input, #content-scroll input.clay-input { max-width: 100%; }
+      #mobile-nav .nav-btn-mob i { font-size: 18px; }
+      body[data-menu-pos="bawah"] #mobile-nav { overflow: visible; }
     }
   </style>
 </head>
@@ -573,7 +580,7 @@
         </div>
       </header>
 
-      <div id="content-scroll" class="flex-1 overflow-y-auto px-4 sm:px-7 pb-28 md:pb-8 space-y-6">
+      <div id="content-scroll" class="flex-1 overflow-y-auto px-3.5 sm:px-7 pb-44 md:pb-8 space-y-5 sm:space-y-6">
 
         <!-- VIEW 1: DASHBOARD -->
         <section id="view-dashboard" class="space-y-6">
@@ -756,12 +763,12 @@
         <!-- VIEW 2: DATA KELAS -->
         <section id="view-kelas" class="hidden space-y-6">
           <div class="clay-card p-5 sm:p-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-              <div>
-                <h2 class="text-lg font-extrabold text-clay-textMain">Daftar Rombongan Belajar (Kelas)</h2>
+            <div class="flex flex-row items-center justify-between gap-3 mb-5">
+              <div class="min-w-0">
+                <h2 class="text-base sm:text-lg font-extrabold text-clay-textMain leading-snug">Daftar Rombongan Belajar (Kelas)</h2>
                 <p class="text-xs text-clay-textBody">Menampilkan daftar kelas yang diampu beserta wali kelas dan jumlah siswa.</p>
               </div>
-              <button id="btn-add-kelas" onclick="window.openModalKelas()" class="clay-btn-primary px-5 py-2.5 text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+              <button id="btn-add-kelas" onclick="window.openModalKelas()" class="clay-btn-primary px-3.5 sm:px-5 py-2.5 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 shrink-0">
                 <i class="ph-bold ph-plus"></i>
                 <span>Tambah Kelas Baru</span>
               </button>
@@ -1224,46 +1231,46 @@
     <div id="mobile-nav-overlay" onclick="window.closeMobileMenu()" class="hidden fixed inset-0 z-30 bg-stone-900/35 backdrop-blur-[2px] md:hidden"></div>
 
     <!-- MOBILE NAVIGATION (posisi mengikuti Pengaturan) -->
-    <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-full px-2 py-2 flex items-center justify-around shadow-xl border border-white/70 overflow-x-auto">
-      <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-bold clay-nav-active shrink-0">
+    <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-[26px] px-2 py-2 flex flex-wrap items-stretch justify-center gap-1 shadow-xl border border-white/70">
+      <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-bold clay-nav-active">
         <i class="ph-fill ph-house text-lg"></i>
-        <span>Beranda</span>
+        <span class="w-full truncate text-center">Beranda</span>
       </button>
-      <button onclick="window.navigate('kelas')" data-nav="kelas" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button onclick="window.navigate('kelas')" data-nav="kelas" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-chalkboard text-lg"></i>
-        <span>Kelas</span>
+        <span class="w-full truncate text-center">Kelas</span>
       </button>
-      <button onclick="window.navigate('siswa')" data-nav="siswa" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button onclick="window.navigate('siswa')" data-nav="siswa" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-student text-lg"></i>
-        <span>Siswa</span>
+        <span class="w-full truncate text-center">Siswa</span>
       </button>
-      <button onclick="window.navigate('absen')" data-nav="absen" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button onclick="window.navigate('absen')" data-nav="absen" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-calendar-check text-lg"></i>
-        <span>Absen</span>
+        <span class="w-full truncate text-center">Absen</span>
       </button>
-      <button onclick="window.navigate('nilai')" data-nav="nilai" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button onclick="window.navigate('nilai')" data-nav="nilai" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-exam text-lg"></i>
-        <span>Nilai</span>
+        <span class="w-full truncate text-center">Nilai</span>
       </button>
-      <button onclick="window.navigate('jurnal')" data-nav="jurnal" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button onclick="window.navigate('jurnal')" data-nav="jurnal" class="nav-btn-mob flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-notebook text-lg"></i>
-        <span>Jurnal</span>
+        <span class="w-full truncate text-center">Jurnal</span>
       </button>
-      <button id="nav-rapor-mobile" onclick="window.navigate('rapor')" data-nav="rapor" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button id="nav-rapor-mobile" onclick="window.navigate('rapor')" data-nav="rapor" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-scroll text-lg"></i>
-        <span>Rapor</span>
+        <span class="w-full truncate text-center">Rapor</span>
       </button>
-      <button id="nav-mapel-mobile" onclick="window.navigate('mapel')" data-nav="mapel" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button id="nav-mapel-mobile" onclick="window.navigate('mapel')" data-nav="mapel" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-books text-lg"></i>
-        <span>Mapel</span>
+        <span class="w-full truncate text-center">Mapel</span>
       </button>
-      <button id="nav-users-mobile" onclick="window.navigate('users')" data-nav="users" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button id="nav-users-mobile" onclick="window.navigate('users')" data-nav="users" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-users-three text-lg"></i>
-        <span>Akun</span>
+        <span class="w-full truncate text-center">Akun</span>
       </button>
-      <button id="nav-settings-mobile" onclick="window.navigate('settings')" data-nav="settings" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-2.5 rounded-full text-[10px] font-semibold text-clay-textMain shrink-0">
+      <button id="nav-settings-mobile" onclick="window.navigate('settings')" data-nav="settings" class="nav-btn-mob hidden flex flex-col items-center justify-center py-1.5 px-0.5 rounded-2xl text-[9px] leading-tight flex-1 basis-[17%] min-w-0 font-semibold text-clay-textMain">
         <i class="ph-fill ph-gear-six text-lg"></i>
-        <span>Setelan</span>
+        <span class="w-full truncate text-center">Setelan</span>
       </button>
     </nav>
 
@@ -2057,7 +2064,7 @@
       if (icon) icon.className = 'ph-bold ph-list text-xl';
       if (nav) {
         if (pos === 'bawah') {
-          nav.className = 'md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-full px-2 py-2 flex items-center justify-around shadow-xl border border-white/70 overflow-x-auto';
+          nav.className = 'md:hidden fixed bottom-3 left-3 right-3 z-40 clay-sidebar rounded-[26px] px-2 py-2 flex flex-wrap items-stretch justify-center gap-1 shadow-xl border border-white/70';
         } else if (pos === 'kiri-atas') {
           nav.className = 'md:hidden fixed top-0 left-0 bottom-0 z-40 clay-sidebar rounded-r-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-r border-white/70 overflow-y-auto -translate-x-full';
         } else {
