@@ -1951,6 +1951,7 @@
       unsubscribers = [];
       if (!IS_PREVIEW && auth && auth.currentUser) await signOut(auth).catch(() => {});
       currentUser = null;
+      applyMenuPosition(state.settings.menuPosition || 'bawah');
       document.getElementById('login-password').value = '';
       document.getElementById('login-screen').classList.remove('hidden');
       showToast('Berhasil keluar dari sesi.', 'info');
@@ -1958,6 +1959,7 @@
 
     function enterApplication() {
       document.getElementById('login-screen').classList.add('hidden');
+      applyMenuPosition(state.settings.menuPosition || 'bawah');
       document.getElementById('sidebar-user-name').textContent = currentUser.nama.split(',')[0];
       document.getElementById('hero-teacher-name').textContent = currentUser.nama;
 
@@ -2071,8 +2073,9 @@
           nav.className = 'md:hidden fixed top-0 right-0 bottom-0 z-40 clay-sidebar rounded-l-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-l border-white/70 overflow-y-auto translate-x-full';
         }
       }
+      if (nav && !currentUser) nav.classList.add('hidden');
       if (toggle) {
-        if (pos === 'bawah') {
+        if (pos === 'bawah' || !currentUser) {
           toggle.classList.add('hidden');
           toggle.classList.remove('flex');
         } else {
