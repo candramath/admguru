@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>EduClay — Aplikasi Administrasi Guru Modern</title>
+  <title>Aplikasi Administrasi Guru Modern</title>
 
-  <meta name="theme-color" content="#FBF7F0" />
+  <meta name="theme-color" content="#FBF6F1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <link rel="manifest" href='data:application/manifest+json,{"name":"EduClay Administrasi Guru","short_name":"EduClay","start_url":".","display":"standalone","background_color":"#FBF7F0","theme_color":"#F08A6C","icons":[{"src":"https://placehold.co/192x192/F08A6C/FFFDF9?text=EC","sizes":"192x192","type":"image/png"},{"src":"https://placehold.co/512x512/689F95/FFFDF9?text=EduClay","sizes":"512x512","type":"image/png"}]}' />
+  <link rel="manifest" href='data:application/manifest+json,{"name":"EduClay Administrasi Guru","short_name":"EduClay","start_url":".","display":"standalone","background_color":"#FBF6F1","theme_color":"#9B7EDE","icons":[{"src":"https://placehold.co/192x192/9B7EDE/FFFEFC?text=EC","sizes":"192x192","type":"image/png"},{"src":"https://placehold.co/512x512/6FBF8A/FFFEFC?text=EduClay","sizes":"512x512","type":"image/png"}]}' />
 
   <!-- Fonts: Plus Jakarta Sans & Quicksand for soft rounded Claymorphism typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,24 +34,24 @@
           },
           colors: {
             clay: {
-              bg: '#FBF7F0',
-              sidebar: '#D8E2DC',
-              surface: '#FFFDF9',
-              sage: '#E2ECE9',
-              sageBadge: '#6B9E94',
-              peach: '#FADCD2',
-              peachBadge: '#F28467',
-              butter: '#FDECC8',
+              bg: '#FBF6F1',
+              sidebar: '#CDBBF3',
+              surface: '#FFFEFC',
+              sage: '#E9E2FB',
+              sageBadge: '#9B7EDE',
+              peach: '#FDE3E0',
+              peachBadge: '#F49B8A',
+              butter: '#FFF0C9',
               butterBadge: '#F5B851',
-              sky: '#DCE7F3',
-              skyBadge: '#7FA6C9',
-              coral: '#F08A6C',
-              coralHover: '#E07556',
-              teal: '#689F95',
-              tealHover: '#568B81',
-              textMain: '#3D2C24',
-              textBody: '#6E5D53',
-              textMuted: '#9C8B80',
+              sky: '#DFF3E4',
+              skyBadge: '#B7A3EA',
+              coral: '#9B7EDE',
+              coralHover: '#8666D6',
+              teal: '#6FBF8A',
+              tealHover: '#4FA873',
+              textMain: '#2E2440',
+              textBody: '#6F6584',
+              textMuted: '#A79BC0',
             }
           }
         }
@@ -65,8 +65,8 @@
       padding: 0;
       width: 100%;
       min-height: 100vh;
-      background-color: #FBF7F0;
-      color: #3D2C24;
+      background-color: #FBF6F1;
+      color: #2E2440;
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
       -webkit-tap-highlight-color: transparent;
@@ -77,7 +77,7 @@
       inset: 0;
       width: 100vw;
       height: 100vh;
-      background-color: #FBF7F0;
+      background-color: #FBF6F1;
       z-index: 9999;
       display: flex;
       overflow: hidden;
@@ -88,26 +88,26 @@
       height: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #F4EFE6;
+      background: #F3EEFA;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb {
-      background: #D5C8B8;
+      background: #D8CCF0;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #B8A896;
+      background: #B7A3EA;
     }
 
     .clay-shell {
-      background-color: #FBF7F0;
+      background-color: #FBF6F1;
       box-shadow: 
         inset 4px 4px 10px rgba(255, 255, 255, 0.9),
         inset -4px -4px 12px rgba(185, 170, 155, 0.25);
     }
 
     .clay-sidebar {
-      background-color: #D8E2DC;
+      background-color: #CDBBF3;
       box-shadow: 
         8px 10px 24px rgba(155, 168, 160, 0.35),
         -4px -4px 14px rgba(255, 255, 255, 0.85),
@@ -116,7 +116,7 @@
     }
 
     .clay-card {
-      background-color: #FFFDF9;
+      background-color: #FFFEFC;
       border-radius: 1.75rem;
       box-shadow: 
         8px 10px 20px rgba(185, 170, 155, 0.24),
@@ -128,7 +128,7 @@
     }
 
     .clay-card-sage {
-      background: linear-gradient(145deg, #E8F1EE, #DCE7E3);
+      background: linear-gradient(145deg, #EFE9FB, #E2D8F8);
       border-radius: 1.75rem;
       box-shadow: 
         7px 9px 18px rgba(165, 180, 175, 0.28),
@@ -138,7 +138,7 @@
     }
 
     .clay-card-peach {
-      background: linear-gradient(145deg, #FCE3DA, #F7D3C6);
+      background: linear-gradient(145deg, #FFE9E4, #FBD9D2);
       border-radius: 1.75rem;
       box-shadow: 
         7px 9px 18px rgba(195, 160, 148, 0.28),
@@ -148,7 +148,7 @@
     }
 
     .clay-card-butter {
-      background: linear-gradient(145deg, #FFF1D2, #F9E5BC);
+      background: linear-gradient(145deg, #FFF6DC, #FFEFC4);
       border-radius: 1.75rem;
       box-shadow: 
         7px 9px 18px rgba(195, 180, 145, 0.28),
@@ -158,7 +158,7 @@
     }
 
     .clay-card-sky {
-      background: linear-gradient(145deg, #E3EDF8, #D5E2F0);
+      background: linear-gradient(145deg, #E6F6EA, #D2EEDB);
       border-radius: 1.75rem;
       box-shadow: 
         7px 9px 18px rgba(160, 175, 195, 0.28),
@@ -177,8 +177,8 @@
     }
 
     .clay-btn-primary {
-      background: linear-gradient(145deg, #F59578, #EB7E5E);
-      color: #FFFDF9;
+      background: linear-gradient(145deg, #B7A3EA, #9B7EDE);
+      color: #FFFEFC;
       border-radius: 9999px;
       box-shadow: 
         5px 7px 14px rgba(224, 117, 86, 0.35),
@@ -196,8 +196,8 @@
     }
 
     .clay-btn-secondary {
-      background: linear-gradient(145deg, #74ABA1, #5E948A);
-      color: #FFFDF9;
+      background: linear-gradient(145deg, #8FD0A0, #5FA873);
+      color: #FFFEFC;
       border-radius: 9999px;
       box-shadow: 
         5px 7px 14px rgba(104, 159, 149, 0.32),
@@ -215,8 +215,8 @@
     }
 
     .clay-btn-cream {
-      background: #FFFDF9;
-      color: #3D2C24;
+      background: #FFFEFC;
+      color: #2E2440;
       border-radius: 9999px;
       box-shadow: 
         4px 6px 12px rgba(175, 160, 145, 0.25),
@@ -226,7 +226,7 @@
       transition: all 0.15s ease;
     }
     .clay-btn-cream:hover {
-      background: #FFF9F0;
+      background: #FBF6FF;
       transform: translateY(-1px);
     }
     .clay-btn-cream:active {
@@ -234,28 +234,28 @@
     }
 
     .clay-input {
-      background-color: #F7F2E9;
+      background-color: #F6F1FA;
       border-radius: 1rem;
       box-shadow: 
         inset 3px 3px 7px rgba(180, 165, 150, 0.25),
         inset -3px -3px 7px rgba(255, 255, 255, 0.9),
         1px 1px 2px rgba(255, 255, 255, 0.8);
       border: 1px solid rgba(220, 210, 195, 0.5);
-      color: #3D2C24;
+      color: #2E2440;
       transition: all 0.2s ease;
     }
     .clay-input:focus {
       outline: none;
-      background-color: #FFFDF9;
-      border-color: #F08A6C;
+      background-color: #FFFEFC;
+      border-color: #9B7EDE;
       box-shadow: 
         inset 2px 2px 5px rgba(240, 138, 108, 0.12),
         0 0 0 3px rgba(240, 138, 108, 0.18);
     }
 
     .clay-nav-active {
-      background-color: #FFFDF9;
-      color: #3D2C24;
+      background-color: #FFFEFC;
+      color: #2E2440;
       font-weight: 700;
       box-shadow: 
         5px 6px 14px rgba(140, 155, 148, 0.35),
@@ -280,6 +280,31 @@
     .animate-float {
       animation: floatSlow 4s ease-in-out infinite;
     }
+
+    /* === Tema Lavender Pastel (referensi dashboard clay) === */
+    .clay-sidebar {
+      background: linear-gradient(180deg, #D8C9F8 0%, #C4AFF2 55%, #B7A3EA 100%);
+      box-shadow:
+        8px 10px 24px rgba(155, 126, 222, 0.35),
+        -4px -4px 14px rgba(255, 255, 255, 0.85),
+        inset 3px 3px 6px rgba(255, 255, 255, 0.65),
+        inset -3px -3px 8px rgba(117, 88, 196, 0.25);
+    }
+    aside .nav-btn { color: #FFFFFF; }
+    aside .nav-btn:hover { background-color: rgba(255, 255, 255, 0.28); }
+    aside .nav-btn.clay-nav-active {
+      background-color: #FFFEFC;
+      color: #8666D6;
+      box-shadow: 5px 6px 14px rgba(117, 88, 196, 0.35), inset 2px 2px 4px rgba(255,255,255,0.95);
+    }
+    nav.fixed .nav-btn { color: #FFFFFF; }
+    nav.fixed .nav-btn.clay-nav-active { background-color: #FFFEFC; color: #8666D6; }
+    #sidebar-school-name { color: #5B439E; }
+    #login-screen { background: linear-gradient(145deg, #F3EEFC 0%, #FDECEA 55%, #FFF6DC 100%); }
+    .clay-input:focus {
+      border-color: #9B7EDE;
+      box-shadow: inset 2px 2px 5px rgba(155, 126, 222, 0.12), 0 0 0 3px rgba(155, 126, 222, 0.20);
+    }
   </style>
 </head>
 <body>
@@ -287,7 +312,7 @@
   <div id="app-wrapper" class="flex flex-col md:flex-row p-0 md:p-4 gap-4">
 
     <!-- LOGIN SCREEN -->
-    <div id="login-screen" class="fixed inset-0 z-50 bg-[#FBF7F0] flex items-center justify-center p-4 overflow-y-auto">
+    <div id="login-screen" class="fixed inset-0 z-50 bg-[#FBF6F1] flex items-center justify-center p-4 overflow-y-auto">
       <div class="w-full max-w-md my-auto">
         <div id="preview-login-banner" class="hidden mb-4 clay-card-butter p-4 text-xs text-clay-textMain">
           <div class="flex items-center gap-2 font-bold text-sm mb-1">
@@ -316,15 +341,15 @@
         <div class="clay-card p-6 sm:p-8">
           <div class="flex flex-col items-center text-center mb-6">
             <div class="w-20 h-20 rounded-full clay-sidebar p-1.5 mb-3 flex items-center justify-center">
-              <div class="w-full h-full rounded-full bg-gradient-to-tr from-[#F08A6C] to-[#F5B851] flex items-center justify-center text-white shadow-inner">
-                <i class="ph-fill ph-graduation-cap text-4xl"></i>
+              <div class="w-full h-full rounded-full bg-[#FFFEFC] flex items-center justify-center overflow-hidden shadow-inner">
+                <img id="login-school-logo" src="" alt="Logo Sekolah" class="w-full h-full object-contain p-1" />
               </div>
             </div>
             <h1 id="login-app-name" class="text-2xl font-extrabold font-display text-clay-textMain tracking-tight">EduClay Guru</h1>
             <p class="text-sm text-clay-textBody mt-1">Sistem Administrasi Kelas, Absensi, Nilai & Jurnal</p>
           </div>
 
-          <div class="grid grid-cols-2 gap-2 p-1.5 rounded-full bg-[#EFE9DF] mb-6 shadow-inner">
+          <div class="grid grid-cols-2 gap-2 p-1.5 rounded-full bg-[#EFE9F8] mb-6 shadow-inner">
             <button type="button" id="tab-login-guru" onclick="window.switchLoginRole('guru')" class="py-2.5 px-4 rounded-full text-xs sm:text-sm font-bold transition-all clay-nav-active flex items-center justify-center gap-1.5">
               <i class="ph-fill ph-chalkboard-teacher text-base text-clay-teal"></i>
               <span>Guru Mapel</span>
@@ -374,17 +399,17 @@
     <aside class="hidden md:flex flex-col w-64 shrink-0 clay-sidebar rounded-[34px] p-4 justify-between select-none overflow-y-auto">
       <div>
         <div class="flex flex-col items-center mb-6 pt-2">
-          <div class="w-24 h-24 rounded-full bg-[#FFFDF9] p-2 shadow-md mb-3 relative">
-            <div class="w-full h-full rounded-full bg-gradient-to-b from-[#FADCD2] to-[#E2ECE9] flex items-center justify-center overflow-hidden">
-              <img id="sidebar-school-logo" src="" alt="Logo" class="hidden w-full h-full object-contain p-1" onerror="this.classList.add('hidden'); document.getElementById('sidebar-default-avatar').classList.remove('hidden');" />
+          <div class="w-24 h-24 rounded-full bg-[#FFFEFC] p-2 shadow-md mb-3 relative">
+            <div class="w-full h-full rounded-full bg-gradient-to-b from-[#FDE3E0] to-[#E9E2FB] flex items-center justify-center overflow-hidden">
+              <img id="sidebar-school-logo" src="" alt="Logo Sekolah" class="w-full h-full object-contain p-1" />
               <svg id="sidebar-default-avatar" viewBox="0 0 100 100" class="w-20 h-20">
                 <circle cx="50" cy="36" r="18" fill="#F3C6B6" />
                 <path d="M30 34 C30 16, 70 16, 70 34 C72 24, 65 14, 50 14 C35 14, 28 24, 30 34 Z" fill="#5C3A21" />
-                <circle cx="43" cy="36" r="2.3" fill="#3D2C24" />
-                <circle cx="57" cy="36" r="2.3" fill="#3D2C24" />
-                <path d="M45 43 Q50 47 55 43" stroke="#3D2C24" stroke-width="2.2" fill="none" stroke-linecap="round" />
-                <path d="M24 86 C24 64, 76 64, 76 86 Z" fill="#689F95" />
-                <path d="M38 66 L50 78 L62 66" fill="#FFFDF9" />
+                <circle cx="43" cy="36" r="2.3" fill="#2E2440" />
+                <circle cx="57" cy="36" r="2.3" fill="#2E2440" />
+                <path d="M45 43 Q50 47 55 43" stroke="#2E2440" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                <path d="M24 86 C24 64, 76 64, 76 86 Z" fill="#6FBF8A" />
+                <path d="M38 66 L50 78 L62 66" fill="#FFFEFC" />
               </svg>
             </div>
             <span id="sidebar-role-dot" class="absolute bottom-1 right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-white"></span>
@@ -398,14 +423,14 @@
 
         <nav class="space-y-2" id="desktop-nav">
           <button onclick="window.navigate('dashboard')" data-nav="dashboard" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm transition-all clay-nav-active">
-            <span class="w-8 h-8 rounded-xl bg-[#689F95]/20 text-[#497D74] flex items-center justify-center">
+            <span class="w-8 h-8 rounded-xl bg-[#6FBF8A]/20 text-[#3E8E57] flex items-center justify-center">
               <i class="ph-fill ph-house text-lg"></i>
             </span>
             <span>Dashboard</span>
           </button>
 
           <button onclick="window.navigate('kelas')" data-nav="kelas" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold text-clay-textMain hover:bg-white/40 transition-all">
-            <span class="w-8 h-8 rounded-xl bg-[#F28467]/20 text-[#D96B4E] flex items-center justify-center">
+            <span class="w-8 h-8 rounded-xl bg-[#F49B8A]/20 text-[#E07A63] flex items-center justify-center">
               <i class="ph-fill ph-chalkboard text-lg"></i>
             </span>
             <span>Data Kelas</span>
@@ -419,7 +444,7 @@
           </button>
 
           <button onclick="window.navigate('absen')" data-nav="absen" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold text-clay-textMain hover:bg-white/40 transition-all">
-            <span class="w-8 h-8 rounded-xl bg-[#7FA6C9]/25 text-[#4E789E] flex items-center justify-center">
+            <span class="w-8 h-8 rounded-xl bg-[#B7A3EA]/25 text-[#7558C4] flex items-center justify-center">
               <i class="ph-fill ph-calendar-check text-lg"></i>
             </span>
             <span id="label-nav-absen">Absensi Siswa</span>
@@ -502,12 +527,12 @@
 
           <button onclick="window.navigate('jurnal')" title="Jurnal Mengajar" class="relative w-10 h-10 rounded-full clay-btn-cream flex items-center justify-center">
             <i class="ph-fill ph-bell text-lg text-clay-textBody"></i>
-            <span id="notif-journal-count" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#F08A6C] text-white text-[10px] font-bold flex items-center justify-center shadow">
+            <span id="notif-journal-count" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#9B7EDE] text-white text-[10px] font-bold flex items-center justify-center shadow">
               0
             </span>
           </button>
 
-          <button onclick="window.handleLogout()" title="Keluar Akun" class="w-10 h-10 rounded-full bg-[#D8E2DC] hover:bg-[#c6d4cc] text-[#497D74] clay-icon-box flex items-center justify-center transition-transform active:scale-95">
+          <button onclick="window.handleLogout()" title="Keluar Akun" class="w-10 h-10 rounded-full bg-[#CDBBF3] hover:bg-[#B7A3EA] text-[#3E8E57] clay-icon-box flex items-center justify-center transition-transform active:scale-95">
             <i class="ph-fill ph-sign-out text-lg"></i>
           </button>
         </div>
@@ -521,16 +546,16 @@
             <div class="flex flex-col sm:flex-row items-center gap-5 z-10 text-center sm:text-left">
               <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white/60 p-2 clay-icon-box shrink-0 flex items-center justify-center animate-float">
                 <svg viewBox="0 0 120 120" class="w-full h-full">
-                  <circle cx="60" cy="60" r="50" fill="#FADCD2" />
-                  <path d="M35 98 C35 72, 85 72, 85 98 Z" fill="#84B0A6" />
+                  <circle cx="60" cy="60" r="50" fill="#FDE3E0" />
+                  <path d="M35 98 C35 72, 85 72, 85 98 Z" fill="#B7A3EA" />
                   <circle cx="60" cy="46" r="21" fill="#F4C7B8" />
-                  <path d="M36 46 C36 22, 84 22, 84 46" stroke="#F08A6C" stroke-width="6" fill="none" stroke-linecap="round" />
-                  <circle cx="36" cy="46" r="6" fill="#F08A6C" />
-                  <circle cx="84" cy="46" r="6" fill="#F08A6C" />
+                  <path d="M36 46 C36 22, 84 22, 84 46" stroke="#9B7EDE" stroke-width="6" fill="none" stroke-linecap="round" />
+                  <circle cx="36" cy="46" r="6" fill="#9B7EDE" />
+                  <circle cx="84" cy="46" r="6" fill="#9B7EDE" />
                   <path d="M40 42 C40 24, 80 24, 80 42 C78 30, 68 25, 60 25 C52 25, 42 30, 40 42 Z" fill="#4A2E1B" />
-                  <path d="M51 45 Q54 48 57 45" stroke="#3D2C24" stroke-width="2.4" fill="none" stroke-linecap="round" />
-                  <path d="M63 45 Q66 48 69 45" stroke="#3D2C24" stroke-width="2.4" fill="none" stroke-linecap="round" />
-                  <path d="M55 54 Q60 58 65 54" stroke="#C96A50" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                  <path d="M51 45 Q54 48 57 45" stroke="#2E2440" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                  <path d="M63 45 Q66 48 69 45" stroke="#2E2440" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                  <path d="M55 54 Q60 58 65 54" stroke="#E07A63" stroke-width="2.4" fill="none" stroke-linecap="round" />
                 </svg>
               </div>
               <div>
@@ -559,14 +584,14 @@
 
             <div class="hidden lg:flex flex-col items-center justify-center pr-4 z-10">
               <div class="w-24 h-24 rounded-full bg-white/50 flex items-center justify-center clay-icon-box">
-                <i class="ph-duotone ph-potted-plant text-5xl text-[#689F95]"></i>
+                <i class="ph-duotone ph-potted-plant text-5xl text-[#6FBF8A]"></i>
               </div>
             </div>
           </div>
 
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="clay-card-sage p-4 sm:p-5 flex flex-col justify-between">
-              <div class="w-11 h-11 rounded-2xl bg-[#6B9E94] text-white flex items-center justify-center clay-icon-box mb-3">
+              <div class="w-11 h-11 rounded-2xl bg-[#9B7EDE] text-white flex items-center justify-center clay-icon-box mb-3">
                 <i class="ph-fill ph-users-three text-2xl"></i>
               </div>
               <div>
@@ -577,13 +602,13 @@
             </div>
 
             <div class="clay-card-peach p-4 sm:p-5 flex flex-col justify-between">
-              <div class="w-11 h-11 rounded-2xl bg-[#F28467] text-white flex items-center justify-center clay-icon-box mb-3">
+              <div class="w-11 h-11 rounded-2xl bg-[#F49B8A] text-white flex items-center justify-center clay-icon-box mb-3">
                 <i class="ph-fill ph-chalkboard-teacher text-2xl"></i>
               </div>
               <div>
                 <p class="text-xs font-bold text-clay-textBody">Total Rombel Kelas</p>
                 <h3 id="stat-total-kelas" class="text-2xl sm:text-3xl font-black text-clay-textMain mt-0.5">0</h3>
-                <p class="text-[11px] font-bold text-[#C95B3E] mt-1">Kelas Aktif Diampu</p>
+                <p class="text-[11px] font-bold text-[#D96A52] mt-1">Kelas Aktif Diampu</p>
               </div>
             </div>
 
@@ -599,7 +624,7 @@
             </div>
 
             <div class="clay-card-sky p-4 sm:p-5 flex flex-col justify-between">
-              <div class="w-11 h-11 rounded-2xl bg-[#7FA6C9] text-white flex items-center justify-center clay-icon-box mb-3">
+              <div class="w-11 h-11 rounded-2xl bg-[#B7A3EA] text-white flex items-center justify-center clay-icon-box mb-3">
                 <i class="ph-fill ph-notebook text-2xl"></i>
               </div>
               <div>
@@ -617,7 +642,7 @@
                   <h3 class="text-base sm:text-lg font-extrabold text-clay-textMain">Ikhtisar Kehadiran Sesi Terakhir</h3>
                   <p class="text-xs text-clay-textMuted">Persentase kehadiran siswa per pertemuan</p>
                 </div>
-                <span class="px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-clay-textBody">7 Sesi</span>
+                <span class="px-3 py-1 rounded-full bg-[#F3EEFA] text-xs font-bold text-clay-textBody">7 Sesi</span>
               </div>
 
               <div id="dashboard-bar-chart" class="h-44 flex items-end justify-between gap-2 sm:gap-4 pt-6 pb-2 px-2 border-b border-stone-200/70"></div>
@@ -636,11 +661,11 @@
               <div class="flex flex-col sm:flex-row items-center justify-around gap-6 my-auto py-2">
                 <div class="relative w-36 h-36 flex items-center justify-center shrink-0">
                   <svg viewBox="0 0 36 36" class="w-full h-full -rotate-90">
-                    <circle cx="18" cy="18" r="15.915" fill="transparent" stroke="#EFE9DF" stroke-width="4.5"></circle>
-                    <circle id="donut-seg-hadir" cx="18" cy="18" r="15.915" fill="transparent" stroke="#689F95" stroke-width="4.5" stroke-dasharray="100 0" stroke-dashoffset="0"></circle>
+                    <circle cx="18" cy="18" r="15.915" fill="transparent" stroke="#EFE9F8" stroke-width="4.5"></circle>
+                    <circle id="donut-seg-hadir" cx="18" cy="18" r="15.915" fill="transparent" stroke="#6FBF8A" stroke-width="4.5" stroke-dasharray="100 0" stroke-dashoffset="0"></circle>
                     <circle id="donut-seg-sakit" cx="18" cy="18" r="15.915" fill="transparent" stroke="#F5B851" stroke-width="4.5" stroke-dasharray="0 100" stroke-dashoffset="0"></circle>
-                    <circle id="donut-seg-izin" cx="18" cy="18" r="15.915" fill="transparent" stroke="#7FA6C9" stroke-width="4.5" stroke-dasharray="0 100" stroke-dashoffset="0"></circle>
-                    <circle id="donut-seg-alfa" cx="18" cy="18" r="15.915" fill="transparent" stroke="#F08A6C" stroke-width="4.5" stroke-dasharray="0 100" stroke-dashoffset="0"></circle>
+                    <circle id="donut-seg-izin" cx="18" cy="18" r="15.915" fill="transparent" stroke="#B7A3EA" stroke-width="4.5" stroke-dasharray="0 100" stroke-dashoffset="0"></circle>
+                    <circle id="donut-seg-alfa" cx="18" cy="18" r="15.915" fill="transparent" stroke="#9B7EDE" stroke-width="4.5" stroke-dasharray="0 100" stroke-dashoffset="0"></circle>
                   </svg>
                   <div class="absolute inset-0 flex flex-col items-center justify-center">
                     <span id="donut-center-val" class="text-xl font-black text-clay-textMain">0%</span>
@@ -650,7 +675,7 @@
 
                 <div class="w-full sm:w-auto space-y-2.5 text-xs">
                   <div class="flex items-center justify-between sm:justify-start gap-3">
-                    <span class="w-3.5 h-3.5 rounded-full bg-[#689F95] inline-block shadow-sm"></span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-[#6FBF8A] inline-block shadow-sm"></span>
                     <span class="font-bold text-clay-textBody w-20">Hadir (H)</span>
                     <span id="legend-hadir" class="font-extrabold text-clay-textMain">0% (0)</span>
                   </div>
@@ -660,12 +685,12 @@
                     <span id="legend-sakit" class="font-extrabold text-clay-textMain">0% (0)</span>
                   </div>
                   <div class="flex items-center justify-between sm:justify-start gap-3">
-                    <span class="w-3.5 h-3.5 rounded-full bg-[#7FA6C9] inline-block shadow-sm"></span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-[#B7A3EA] inline-block shadow-sm"></span>
                     <span class="font-bold text-clay-textBody w-20">Izin (I)</span>
                     <span id="legend-izin" class="font-extrabold text-clay-textMain">0% (0)</span>
                   </div>
                   <div class="flex items-center justify-between sm:justify-start gap-3">
-                    <span class="w-3.5 h-3.5 rounded-full bg-[#F08A6C] inline-block shadow-sm"></span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-[#9B7EDE] inline-block shadow-sm"></span>
                     <span class="font-bold text-clay-textBody w-20">Alfa (A)</span>
                     <span id="legend-alfa" class="font-extrabold text-clay-textMain">0% (0)</span>
                   </div>
@@ -737,7 +762,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase tracking-wider">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase tracking-wider">
                     <th class="py-3.5 px-4">No</th>
                     <th class="py-3.5 px-4">NIS / NISN</th>
                     <th class="py-3.5 px-4">Nama Lengkap</th>
@@ -747,7 +772,7 @@
                     <th class="py-3.5 px-4 text-right">Aksi</th>
                   </tr>
                 </thead>
-                <tbody id="siswa-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="siswa-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -785,7 +810,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                     <th class="py-3 px-4">No</th>
                     <th class="py-3 px-4">NIS</th>
                     <th class="py-3 px-4">Nama Siswa</th>
@@ -797,7 +822,7 @@
                     <th class="py-3 px-4 text-right">% Hadir</th>
                   </tr>
                 </thead>
-                <tbody id="absen-rekap-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="absen-rekap-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -850,7 +875,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                     <th class="py-3 px-4">No</th>
                     <th class="py-3 px-4">NIS</th>
                     <th class="py-3 px-4">Nama Siswa</th>
@@ -858,7 +883,7 @@
                     <th class="py-3 px-4">Catatan Capaian / Umpan Balik</th>
                   </tr>
                 </thead>
-                <tbody id="nilai-student-list" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="nilai-student-list" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
 
@@ -898,7 +923,7 @@
               <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
                 <table class="w-full text-left border-collapse">
                   <thead id="nilai-rekap-thead">
-                    <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                    <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                       <th class="py-3 px-4">No</th>
                       <th class="py-3 px-4">Nama Siswa</th>
                       <th class="py-3 px-4">Kelas</th>
@@ -906,7 +931,7 @@
                       <th class="py-3 px-4 text-center">Predikat</th>
                     </tr>
                   </thead>
-                  <tbody id="nilai-rekap-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                  <tbody id="nilai-rekap-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
                 </table>
               </div>
             </div>
@@ -978,7 +1003,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead id="rapor-kelas-thead"></thead>
-                <tbody id="rapor-kelas-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="rapor-kelas-tbody" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -1001,7 +1026,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                     <th class="py-3.5 px-4">Nama Guru</th>
                     <th class="py-3.5 px-4">NIP</th>
                     <th class="py-3.5 px-4">Mapel Utama</th>
@@ -1010,7 +1035,7 @@
                     <th class="py-3.5 px-4 text-right">Aksi</th>
                   </tr>
                 </thead>
-                <tbody id="users-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="users-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -1033,7 +1058,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                     <th class="py-3.5 px-4">No</th>
                     <th class="py-3.5 px-4">Kode</th>
                     <th class="py-3.5 px-4">Mata Pelajaran</th>
@@ -1042,7 +1067,7 @@
                     <th class="py-3.5 px-4 text-right">Aksi</th>
                   </tr>
                 </thead>
-                <tbody id="mapel-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="mapel-table-body" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -1052,7 +1077,7 @@
         <section id="view-settings" class="hidden space-y-6">
           <div class="clay-card p-5 sm:p-7 max-w-3xl">
             <div class="flex items-center gap-3.5 mb-6 border-b border-stone-200/70 pb-4">
-              <div class="w-12 h-12 rounded-2xl bg-[#689F95] text-white flex items-center justify-center clay-icon-box shrink-0">
+              <div class="w-12 h-12 rounded-2xl bg-[#6FBF8A] text-white flex items-center justify-center clay-icon-box shrink-0">
                 <i class="ph-fill ph-buildings text-2xl"></i>
               </div>
               <div>
@@ -1074,13 +1099,27 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold text-clay-textBody mb-1">URL Logo Sekolah <span class="font-normal text-clay-textMuted">(Opsional)</span></label>
+                <label class="block text-xs font-bold text-clay-textBody mb-1">Logo Sekolah</label>
                 <div class="flex items-center gap-3">
-                  <input type="url" id="set-school-logo" oninput="window.previewSettingsLogo(this.value)" placeholder="https://placehold.co/120x120/689F95/FFFDF9?text=LOGO" class="flex-1 clay-input px-3.5 py-2.5 text-sm font-medium" />
-                  <div class="w-11 h-11 rounded-2xl bg-[#F4EFE6] border border-stone-300 flex items-center justify-center overflow-hidden shrink-0">
-                    <img id="set-logo-preview" src="https://placehold.co/120x120/689F95/FFFDF9?text=LOGO" alt="Preview Logo" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/120x120/F08A6C/FFFDF9?text=LOGO'" />
+                  <div class="w-16 h-16 rounded-2xl bg-[#FFFEFC] border border-stone-300 flex items-center justify-center overflow-hidden shrink-0">
+                    <img id="set-logo-preview" src="" alt="Preview Logo Sekolah" class="w-full h-full object-contain p-1" />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <label for="set-logo-file" class="clay-btn-secondary px-4 py-2 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer">
+                        <i class="ph-bold ph-upload-simple text-sm"></i>
+                        <span>Upload Logo</span>
+                      </label>
+                      <input type="file" id="set-logo-file" accept="image/*" class="hidden" onchange="window.handleSchoolLogoUpload(this)" />
+                      <button type="button" id="btn-remove-logo" onclick="window.removeSchoolLogo()" class="clay-btn-cream px-4 py-2 text-xs font-bold inline-flex items-center gap-1.5">
+                        <i class="ph-bold ph-trash text-sm"></i>
+                        <span>Hapus Logo</span>
+                      </button>
+                    </div>
+                    <p id="set-logo-status" class="text-[11px] text-clay-textMuted mt-1.5">Belum upload logo — memakai logo standar.</p>
                   </div>
                 </div>
+                <input type="url" id="set-school-logo" oninput="window.previewSettingsLogo(this.value)" placeholder="atau tempel URL logo (opsional)" class="w-full clay-input px-3.5 py-2.5 text-sm font-medium mt-2" />
               </div>
 
               <div>
@@ -1245,7 +1284,7 @@
       <div id="modal-import-siswa" class="hidden clay-card w-full max-w-2xl p-6 my-auto">
         <div class="flex items-center justify-between mb-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-10 h-10 rounded-2xl bg-[#689F95] text-white flex items-center justify-center clay-icon-box">
+            <div class="w-10 h-10 rounded-2xl bg-[#6FBF8A] text-white flex items-center justify-center clay-icon-box">
               <i class="ph-fill ph-microsoft-excel-logo text-xl"></i>
             </div>
             <div>
@@ -1286,7 +1325,7 @@
               <label class="block text-xs font-bold text-clay-textBody mb-1">
                 3. Pilih File Excel (.xlsx / .xls)
               </label>
-              <input type="file" id="import-siswa-file" accept=".xlsx,.xls" onchange="window.handleFileImportSiswa(event)" class="w-full clay-input px-3 py-2 text-xs font-semibold file:mr-3 file:py-1 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-bold file:bg-[#F08A6C] file:text-white hover:file:bg-[#E07556] cursor-pointer" />
+              <input type="file" id="import-siswa-file" accept=".xlsx,.xls" onchange="window.handleFileImportSiswa(event)" class="w-full clay-input px-3 py-2 text-xs font-semibold file:mr-3 file:py-1 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-bold file:bg-[#9B7EDE] file:text-white hover:file:bg-[#8666D6] cursor-pointer" />
             </div>
           </div>
 
@@ -1297,7 +1336,7 @@
             </div>
             <div class="max-h-52 overflow-y-auto rounded-2xl border border-stone-200/80">
               <table class="w-full text-left border-collapse">
-                <thead class="sticky top-0 bg-[#F4EFE6] text-clay-textBody text-[10px] font-extrabold uppercase">
+                <thead class="sticky top-0 bg-[#F3EEFA] text-clay-textBody text-[10px] font-extrabold uppercase">
                   <tr>
                     <th class="py-2.5 px-3">No</th>
                     <th class="py-2.5 px-3">NIS</th>
@@ -1307,7 +1346,7 @@
                     <th class="py-2.5 px-3">Status</th>
                   </tr>
                 </thead>
-                <tbody id="import-preview-tbody" class="divide-y divide-stone-200/60 text-xs bg-[#FFFDF9]"></tbody>
+                <tbody id="import-preview-tbody" class="divide-y divide-stone-200/60 text-xs bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -1358,7 +1397,7 @@
             <label class="block text-xs font-bold text-clay-textBody mb-1">Ringkasan Kegiatan Pembelajaran</label>
             <textarea id="form-jurnal-kegiatan" rows="2" required placeholder="Diskusi kelompok, latihan soal kontekstual..." class="w-full clay-input px-3 py-2 text-sm font-medium"></textarea>
           </div>
-          <div class="rounded-3xl border border-stone-200/70 bg-[#F7F2E9]/70 p-4 sm:p-5 space-y-3">
+          <div class="rounded-3xl border border-stone-200/70 bg-[#F6F1FA]/70 p-4 sm:p-5 space-y-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <h4 class="text-sm sm:text-base font-extrabold text-clay-textMain">Absensi Siswa</h4>
@@ -1372,7 +1411,7 @@
             <div class="overflow-x-auto rounded-2xl border border-stone-200/70">
               <table class="w-full min-w-[640px] text-left border-collapse">
                 <thead>
-                  <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+                  <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
                     <th class="py-3 px-4">No</th>
                     <th class="py-3 px-4">NIS</th>
                     <th class="py-3 px-4">Nama Siswa</th>
@@ -1380,7 +1419,7 @@
                     <th class="py-3 px-4">Keterangan</th>
                   </tr>
                 </thead>
-                <tbody id="jurnal-absen-student-list" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFDF9]"></tbody>
+                <tbody id="jurnal-absen-student-list" class="divide-y divide-stone-200/60 text-xs sm:text-sm bg-[#FFFEFC]"></tbody>
               </table>
             </div>
           </div>
@@ -1521,6 +1560,20 @@
     let auth = null;
     let db = null;
     let unsubscribers = [];
+
+    // Template logo standar: dipakai bila logo sekolah belum diupload
+    const DEFAULT_SCHOOL_LOGO = 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+        <path d="M120 14 L196 42 V112 C196 166 164 204 120 226 C76 204 44 166 44 112 V42 Z" fill="#9B7EDE"/>
+        <path d="M120 30 L182 53 V112 C182 158 156 190 120 209 C84 190 58 158 58 112 V53 Z" fill="#FFF7E8"/>
+        <polygon points="120,58 176,82 120,106 64,82" fill="#2E2440"/>
+        <path d="M88 94 V122 C88 136 152 136 152 122 V94 L120 108 Z" fill="#9B7EDE"/>
+        <line x1="176" y1="82" x2="176" y2="118" stroke="#F5B851" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="176" cy="126" r="8" fill="#F5B851"/>
+        <path d="M64 168 C84 154 104 154 120 166 C136 154 156 154 176 168 V190 C156 176 136 176 120 188 C104 176 84 176 64 190 Z" fill="#6FBF8A"/>
+        <line x1="120" y1="166" x2="120" y2="188" stroke="#FFF7E8" stroke-width="5"/>
+      </svg>`);
+    let pendingSchoolLogo = null;
 
     let currentLoginTab = 'guru';
     let currentUser = null;
@@ -1907,18 +1960,16 @@
       const schoolSidebarEl = document.getElementById('sidebar-school-name');
       if (schoolSidebarEl) schoolSidebarEl.textContent = s.schoolName || 'Sekolah EduClay';
 
+      const logoSrc = (s.schoolLogo && s.schoolLogo.trim() !== '') ? s.schoolLogo : DEFAULT_SCHOOL_LOGO;
       const logoImg = document.getElementById('sidebar-school-logo');
       const avatarSvg = document.getElementById('sidebar-default-avatar');
-      if (logoImg && avatarSvg) {
-        if (s.schoolLogo && s.schoolLogo.trim() !== '') {
-          logoImg.src = s.schoolLogo;
-          logoImg.classList.remove('hidden');
-          avatarSvg.classList.add('hidden');
-        } else {
-          logoImg.classList.add('hidden');
-          avatarSvg.classList.remove('hidden');
-        }
+      if (logoImg) {
+        logoImg.src = logoSrc;
+        logoImg.classList.remove('hidden');
       }
+      if (avatarSvg) avatarSvg.classList.add('hidden');
+      const loginLogoImg = document.getElementById('login-school-logo');
+      if (loginLogoImg) loginLogoImg.src = logoSrc;
     }
 
     window.navigate = function(viewName) {
@@ -2162,7 +2213,7 @@
 
       const barContainer = document.getElementById('dashboard-bar-chart');
       const labelContainer = document.getElementById('dashboard-bar-labels');
-      const colors = ['#F5A888', '#F5B851', '#A5C3A7', '#F08A6C', '#89B0D3', '#76ABA1', '#DFB2C9'];
+      const colors = ['#F7B8A8', '#F5B851', '#8FD0A0', '#9B7EDE', '#C4B2F2', '#76ABA1', '#DFB2C9'];
       const dayLabels = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
       const recentSessions = visibleAttendances.slice(-7);
 
@@ -2178,9 +2229,9 @@
       labelContainer.innerHTML = dayLabels.map(d => `<span class="flex-1 text-center">${d}</span>`).join('');
 
       document.getElementById('dashboard-recent-journals').innerHTML = visibleJournals.length === 0
-        ? `<div class="p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Belum ada jurnal mengajar.</div>`
+        ? `<div class="p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Belum ada jurnal mengajar.</div>`
         : visibleJournals.slice(-3).reverse().map(j => `
-          <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F7F2E9] border border-white">
+          <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F6F1FA] border border-white">
             <div class="min-w-0">
               <h4 class="text-xs sm:text-sm font-extrabold text-clay-textMain truncate">${escapeHtml(j.materi)}</h4>
               <p class="text-[11px] text-clay-textBody truncate">${escapeHtml(j.namaKelas)} - ${escapeHtml(j.mapel)} (${escapeHtml(j.tanggal)})</p>
@@ -2189,11 +2240,11 @@
         `).join('');
 
       document.getElementById('dashboard-recent-grades').innerHTML = visibleGrades.length === 0
-        ? `<div class="p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Belum ada data penilaian.</div>`
+        ? `<div class="p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Belum ada data penilaian.</div>`
         : visibleGrades.slice(-3).reverse().map(g => {
             const avg = g.scores?.length > 0 ? Math.round(g.scores.reduce((a, b) => a + Number(b.nilai || 0), 0) / g.scores.length) : 0;
             return `
-              <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#E2ECE9] border border-white">
+              <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#E9E2FB] border border-white">
                 <div class="min-w-0">
                   <h4 class="text-xs sm:text-sm font-extrabold text-clay-textMain truncate">[${escapeHtml(g.jenisNilai)}] ${escapeHtml(g.judulPenilaian)}</h4>
                   <p class="text-[11px] text-clay-textBody truncate">${escapeHtml(g.namaKelas)} - Rata-rata: <b>${avg}</b></p>
@@ -2210,7 +2261,7 @@
       const cardThemes = ['clay-card-sage', 'clay-card-peach', 'clay-card-butter', 'clay-card-sky'];
 
       if (visibleClasses.length === 0) {
-        container.innerHTML = `<div class="col-span-full p-8 text-center bg-[#F7F2E9] rounded-3xl text-xs text-clay-textMuted">Belum ada kelas aktif.</div>`;
+        container.innerHTML = `<div class="col-span-full p-8 text-center bg-[#F6F1FA] rounded-3xl text-xs text-clay-textMuted">Belum ada kelas aktif.</div>`;
         return;
       }
 
@@ -2336,7 +2387,7 @@
       }
 
       tbody.innerHTML = filtered.map((s, idx) => `
-        <tr class="hover:bg-[#FBF7F0]">
+        <tr class="hover:bg-[#FBF6F1]">
           <td class="py-3 px-4 font-bold text-clay-textMuted">${idx + 1}</td>
           <td class="py-3 px-4 font-mono font-bold text-clay-textMain">${escapeHtml(s.nis)}</td>
           <td class="py-3 px-4 font-bold text-clay-textMain">${escapeHtml(s.nama)}</td>
@@ -2557,7 +2608,7 @@
       tbody.innerHTML = studentsInClass.map((s, idx) => {
         const st = tempAttendanceMap[s.id]?.status || 'H';
         const ket = tempAttendanceMap[s.id]?.ket || '';
-        const btnClass = (val, activeColor) => st === val ? `${activeColor} text-white font-extrabold shadow-md scale-105` : `bg-[#EFE9DF] text-clay-textBody hover:bg-stone-300 font-semibold`;
+        const btnClass = (val, activeColor) => st === val ? `${activeColor} text-white font-extrabold shadow-md scale-105` : `bg-[#EFE9F8] text-clay-textBody hover:bg-stone-300 font-semibold`;
 
         return `
           <tr>
@@ -2566,10 +2617,10 @@
             <td class="py-3 px-4 font-bold text-clay-textMain">${escapeHtml(s.nama)}</td>
             <td class="py-3 px-4">
               <div class="flex items-center justify-center gap-1.5">
-                <button type="button" onclick="window.setStudentAtt('${s.id}', 'H')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('H', 'bg-[#689F95]')}">H</button>
+                <button type="button" onclick="window.setStudentAtt('${s.id}', 'H')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('H', 'bg-[#6FBF8A]')}">H</button>
                 <button type="button" onclick="window.setStudentAtt('${s.id}', 'S')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('S', 'bg-[#F5B851]')}">S</button>
-                <button type="button" onclick="window.setStudentAtt('${s.id}', 'I')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('I', 'bg-[#7FA6C9]')}">I</button>
-                <button type="button" onclick="window.setStudentAtt('${s.id}', 'A')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('A', 'bg-[#F08A6C]')}">A</button>
+                <button type="button" onclick="window.setStudentAtt('${s.id}', 'I')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('I', 'bg-[#B7A3EA]')}">I</button>
+                <button type="button" onclick="window.setStudentAtt('${s.id}', 'A')" class="w-9 h-9 rounded-xl text-xs transition-all ${btnClass('A', 'bg-[#9B7EDE]')}">A</button>
               </div>
             </td>
             <td class="py-3 px-4"><input type="text" value="${escapeHtml(ket)}" oninput="window.setStudentAttNote('${s.id}', this.value)" placeholder="Keterangan..." class="w-full clay-input px-3 py-1.5 text-xs" /></td>
@@ -2608,8 +2659,8 @@
       if (!tbody || !histBox) return;
 
       if (isAdmin && (!filterCls || !filterMapel || !filterGuru)) {
-        tbody.innerHTML = `<tr><td colspan="9" class="py-10 text-center text-xs font-bold text-clay-textBody bg-[#F7F2E9]/60"><i class="ph-fill ph-funnel text-2xl text-clay-coral block mx-auto mb-1.5"></i>Silakan pilih filter <b>Kelas</b>, <b>Mata Pelajaran</b>, dan <b>Guru Pengajar</b> terlebih dahulu.</td></tr>`;
-        histBox.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Pilih filter di atas.</div>`;
+        tbody.innerHTML = `<tr><td colspan="9" class="py-10 text-center text-xs font-bold text-clay-textBody bg-[#F6F1FA]/60"><i class="ph-fill ph-funnel text-2xl text-clay-coral block mx-auto mb-1.5"></i>Silakan pilih filter <b>Kelas</b>, <b>Mata Pelajaran</b>, dan <b>Guru Pengajar</b> terlebih dahulu.</td></tr>`;
+        histBox.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Pilih filter di atas.</div>`;
         return;
       }
 
@@ -2632,7 +2683,7 @@
         const total = h + sk + iz + al;
         const pct = total > 0 ? Math.round((h / total) * 100) : 0;
         return `
-          <tr class="hover:bg-[#FBF7F0]">
+          <tr class="hover:bg-[#FBF6F1]">
             <td class="py-3 px-4 font-bold text-clay-textMuted">${idx + 1}</td>
             <td class="py-3 px-4 font-mono text-xs font-bold">${escapeHtml(s.nis)}</td>
             <td class="py-3 px-4 font-bold text-clay-textMain">${escapeHtml(s.nama)}</td>
@@ -2646,14 +2697,14 @@
         `;
       }).join('');
 
-      histBox.innerHTML = visibleAttendances.length === 0 ? `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Belum ada absensi dari jurnal mengajar.</div>` : visibleAttendances.slice().reverse().map(att => {
+      histBox.innerHTML = visibleAttendances.length === 0 ? `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Belum ada absensi dari jurnal mengajar.</div>` : visibleAttendances.slice().reverse().map(att => {
         const c = { H: 0, S: 0, I: 0, A: 0 };
         (att.records || []).forEach(r => { if (c[r.status] !== undefined) c[r.status]++; });
         const tidakHadir = (att.records || []).filter(r => r.status !== 'H').map(r => `${escapeHtml(r.nama)} (${r.status})`).join(', ');
         return `
-        <div class="p-4 rounded-2xl bg-[#F7F2E9] border border-white">
+        <div class="p-4 rounded-2xl bg-[#F6F1FA] border border-white">
           <div class="flex flex-wrap items-center gap-2">
-            <span class="px-2.5 py-0.5 rounded-full bg-[#689F95] text-white text-[10px] font-bold">${escapeHtml(att.tanggal)}${att.jamKe ? ' | Jam ke-' + escapeHtml(att.jamKe) : ''}</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-[#6FBF8A] text-white text-[10px] font-bold">${escapeHtml(att.tanggal)}${att.jamKe ? ' | Jam ke-' + escapeHtml(att.jamKe) : ''}</span>
             <span class="text-xs font-extrabold text-clay-textMain">${escapeHtml(att.namaKelas)}</span>
             <span class="px-2.5 py-0.5 rounded-full bg-white/80 text-clay-textBody text-[10px] font-bold">${att.sumber === 'jurnal' ? 'Dari Jurnal' : 'Data Lama'}</span>
           </div>
@@ -2764,9 +2815,9 @@
       if (!tbody || !histBox || !thead) return;
 
       if (isAdmin && (!filterCls || !filterMapel || !filterGuru)) {
-        thead.innerHTML = `<tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase"><th class="py-3 px-4">No</th><th class="py-3 px-4">Nama Siswa</th><th class="py-3 px-4">Kelas</th><th class="py-3 px-4 text-center">Nilai Akhir</th><th class="py-3 px-4 text-center">Predikat</th></tr>`;
-        tbody.innerHTML = `<tr><td colspan="5" class="py-10 text-center text-xs font-bold text-clay-textBody bg-[#F7F2E9]/60"><i class="ph-fill ph-funnel text-2xl text-clay-coral block mx-auto mb-1.5"></i>Silakan pilih filter <b>Kelas</b>, <b>Mata Pelajaran</b>, dan <b>Guru Pengajar</b> terlebih dahulu.</td></tr>`;
-        histBox.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Pilih filter di atas.</div>`;
+        thead.innerHTML = `<tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase"><th class="py-3 px-4">No</th><th class="py-3 px-4">Nama Siswa</th><th class="py-3 px-4">Kelas</th><th class="py-3 px-4 text-center">Nilai Akhir</th><th class="py-3 px-4 text-center">Predikat</th></tr>`;
+        tbody.innerHTML = `<tr><td colspan="5" class="py-10 text-center text-xs font-bold text-clay-textBody bg-[#F6F1FA]/60"><i class="ph-fill ph-funnel text-2xl text-clay-coral block mx-auto mb-1.5"></i>Silakan pilih filter <b>Kelas</b>, <b>Mata Pelajaran</b>, dan <b>Guru Pengajar</b> terlebih dahulu.</td></tr>`;
+        histBox.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Pilih filter di atas.</div>`;
         return;
       }
 
@@ -2786,7 +2837,7 @@
       `).join('');
 
       thead.innerHTML = `
-        <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+        <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
           <th class="py-3 px-4">No</th>
           <th class="py-3 px-4">NIS</th>
           <th class="py-3 px-4">Nama Siswa</th>
@@ -2815,7 +2866,7 @@
         }
 
         return `
-          <tr class="hover:bg-[#FBF7F0]">
+          <tr class="hover:bg-[#FBF6F1]">
             <td class="py-3 px-4 font-bold text-clay-textMuted">${idx + 1}</td>
             <td class="py-3 px-4 font-mono text-xs font-bold">${escapeHtml(s.nis)}</td>
             <td class="py-3 px-4 font-bold text-clay-textMain">${escapeHtml(s.nama)}</td>
@@ -2827,21 +2878,21 @@
         `;
       }).join('');
 
-      histBox.innerHTML = filteredGrades.length === 0 ? `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F7F2E9] rounded-2xl">Belum ada tabel isian penilaian.</div>` : filteredGrades.slice().reverse().map(g => {
+      histBox.innerHTML = filteredGrades.length === 0 ? `<div class="col-span-full p-6 text-center text-xs text-clay-textMuted bg-[#F6F1FA] rounded-2xl">Belum ada tabel isian penilaian.</div>` : filteredGrades.slice().reverse().map(g => {
         const scores = g.scores || [];
         const avg = scores.length > 0 ? Math.round(scores.reduce((a, b) => a + Number(b.nilai || 0), 0) / scores.length) : 0;
         return `
-          <div class="p-4 sm:p-5 rounded-3xl bg-[#F7F2E9] border border-white space-y-3 shadow-sm">
+          <div class="p-4 sm:p-5 rounded-3xl bg-[#F6F1FA] border border-white space-y-3 shadow-sm">
             <div class="flex items-center justify-between border-b border-stone-200/80 pb-3">
               <div>
-                <span class="px-3 py-0.5 rounded-full bg-[#F08A6C] text-white text-xs font-extrabold">${escapeHtml(g.jenisNilai)}</span>
+                <span class="px-3 py-0.5 rounded-full bg-[#9B7EDE] text-white text-xs font-extrabold">${escapeHtml(g.jenisNilai)}</span>
                 <h4 class="text-sm font-extrabold text-clay-textMain mt-1">${escapeHtml(g.judulPenilaian)} (Rata-rata: ${avg})</h4>
               </div>
               <button onclick="window.confirmDelete('grades', '${g.id}', 'Hapus penilaian?')" class="px-3 py-1.5 rounded-full clay-btn-cream text-red-600 text-xs font-bold"><i class="ph-bold ph-trash"></i> Hapus</button>
             </div>
-            <div class="overflow-x-auto rounded-2xl border border-stone-200/70 bg-[#FFFDF9]">
+            <div class="overflow-x-auto rounded-2xl border border-stone-200/70 bg-[#FFFEFC]">
               <table class="w-full text-left border-collapse">
-                <thead><tr class="bg-[#EFE9DF] text-[10px] font-extrabold uppercase"><th class="py-2.5 px-4">No</th><th class="py-2.5 px-4">NIS</th><th class="py-2.5 px-4">Nama Siswa</th><th class="py-2.5 px-4 text-center">Nilai</th><th class="py-2.5 px-4">Catatan</th></tr></thead>
+                <thead><tr class="bg-[#EFE9F8] text-[10px] font-extrabold uppercase"><th class="py-2.5 px-4">No</th><th class="py-2.5 px-4">NIS</th><th class="py-2.5 px-4">Nama Siswa</th><th class="py-2.5 px-4 text-center">Nilai</th><th class="py-2.5 px-4">Catatan</th></tr></thead>
                 <tbody class="divide-y divide-stone-200/60 text-xs">
                   ${scores.map((sc, i) => `<tr><td class="py-2.5 px-4">${i + 1}</td><td class="py-2.5 px-4 font-mono">${escapeHtml(sc.nis || '-')}</td><td class="py-2.5 px-4 font-bold">${escapeHtml(sc.nama)}</td><td class="py-2.5 px-4 text-center font-bold">${sc.nilai}</td><td class="py-2.5 px-4">${escapeHtml(sc.catatan || '-')}</td></tr>`).join('')}
                 </tbody>
@@ -2862,7 +2913,7 @@
       const filterGuru = document.getElementById('jurnal-filter-guru')?.value || '';
 
       if (isAdmin && (!filterCls || !filterMapel || !filterGuru)) {
-        container.innerHTML = `<div class="p-8 text-center bg-[#F7F2E9] rounded-3xl"><i class="ph-fill ph-funnel text-4xl text-clay-coral mb-2"></i><p class="text-sm font-extrabold text-clay-textMain">Pilih Filter Terlebih Dahulu</p></div>`;
+        container.innerHTML = `<div class="p-8 text-center bg-[#F6F1FA] rounded-3xl"><i class="ph-fill ph-funnel text-4xl text-clay-coral mb-2"></i><p class="text-sm font-extrabold text-clay-textMain">Pilih Filter Terlebih Dahulu</p></div>`;
         return;
       }
 
@@ -2877,7 +2928,7 @@
       }
 
       if (visibleJournals.length === 0) {
-        container.innerHTML = `<div class="p-8 text-center bg-[#F7F2E9] rounded-3xl text-xs text-clay-textMuted">Belum ada jurnal mengajar.</div>`;
+        container.innerHTML = `<div class="p-8 text-center bg-[#F6F1FA] rounded-3xl text-xs text-clay-textMuted">Belum ada jurnal mengajar.</div>`;
         return;
       }
 
@@ -2885,7 +2936,7 @@
         <div class="clay-card-sage p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div class="space-y-1.5">
             <div class="flex flex-wrap items-center gap-2">
-              <span class="px-3 py-0.5 rounded-full bg-[#689F95] text-white text-xs font-bold">${escapeHtml(j.tanggal)} | Jam ke-${escapeHtml(j.jamKe)}</span>
+              <span class="px-3 py-0.5 rounded-full bg-[#6FBF8A] text-white text-xs font-bold">${escapeHtml(j.tanggal)} | Jam ke-${escapeHtml(j.jamKe)}</span>
               <span class="px-3 py-0.5 rounded-full bg-white/80 text-clay-textMain text-xs font-extrabold">${escapeHtml(j.namaKelas)}</span>
             </div>
             <h3 class="text-base font-extrabold text-clay-textMain">${escapeHtml(j.materi)}</h3>
@@ -2931,7 +2982,7 @@
       const studentsInClass = state.students.filter(s => s.classId === classId && s.status === 'Aktif');
 
       thead.innerHTML = `
-        <tr class="bg-[#F4EFE6] text-clay-textBody text-[11px] font-extrabold uppercase">
+        <tr class="bg-[#F3EEFA] text-clay-textBody text-[11px] font-extrabold uppercase">
           <th class="py-3.5 px-4">No</th>
           <th class="py-3.5 px-4">NIS</th>
           <th class="py-3.5 px-4">Nama Lengkap Siswa</th>
@@ -2954,7 +3005,7 @@
         let pred = totalAvg >= 70 ? 'Bagus' : 'Perlu Bimbingan';
 
         return `
-          <tr class="hover:bg-[#FBF7F0]">
+          <tr class="hover:bg-[#FBF6F1]">
             <td class="py-3 px-4 font-bold text-clay-textMuted">${idx + 1}</td>
             <td class="py-3 px-4 font-mono text-xs font-bold">${escapeHtml(s.nis)}</td>
             <td class="py-3 px-4 font-bold text-clay-textMain">${escapeHtml(s.nama)}</td>
@@ -3039,11 +3090,11 @@
       const tbody = document.getElementById('mapel-table-body');
       if (!tbody) return;
       tbody.innerHTML = state.subjects.length === 0 ? `<tr><td colspan="6" class="py-8 text-center text-xs text-clay-textMuted">Belum ada mapel.</td></tr>` : state.subjects.map((m, idx) => `
-        <tr class="hover:bg-[#FBF7F0]">
+        <tr class="hover:bg-[#FBF6F1]">
           <td class="py-3 px-4 font-bold text-clay-textMuted">${idx + 1}</td>
           <td class="py-3 px-4 font-mono font-bold text-clay-coral">${escapeHtml(m.kodeMapel)}</td>
           <td class="py-3 px-4 font-extrabold text-clay-textMain">${escapeHtml(m.namaMapel)}</td>
-          <td class="py-3 px-4"><span class="px-3 py-1 rounded-full bg-[#E2ECE9] text-xs font-extrabold">${escapeHtml(m.namaKelas)}</span></td>
+          <td class="py-3 px-4"><span class="px-3 py-1 rounded-full bg-[#E9E2FB] text-xs font-extrabold">${escapeHtml(m.namaKelas)}</span></td>
           <td class="py-3 px-4 font-bold">${escapeHtml(m.teacherName)}</td>
           <td class="py-3 px-4 text-right"><button onclick="window.confirmDelete('subjects', '${m.id}', 'Hapus mapel?')" class="px-2.5 py-1 rounded-xl clay-btn-cream text-xs font-bold text-red-600">Hapus</button></td>
         </tr>
@@ -3089,15 +3140,74 @@
       const s = state.settings || {};
       document.getElementById('set-app-name').value = s.appName || '';
       document.getElementById('set-school-name').value = s.schoolName || '';
-      document.getElementById('set-school-logo').value = s.schoolLogo || '';
+      pendingSchoolLogo = s.schoolLogo || '';
+      document.getElementById('set-school-logo').value = pendingSchoolLogo.startsWith('data:') ? '' : pendingSchoolLogo;
+      updateSchoolLogoPreview();
       document.getElementById('set-school-address').value = s.schoolAddress || '';
       document.getElementById('set-principal-name').value = s.principalName || '';
       document.getElementById('set-principal-nip').value = s.principalNip || '';
     }
 
-    window.previewSettingsLogo = function(url) {
+    function updateSchoolLogoPreview() {
       const img = document.getElementById('set-logo-preview');
-      if (img) img.src = url || 'https://placehold.co/120x120/689F95/FFFDF9?text=LOGO';
+      const status = document.getElementById('set-logo-status');
+      const removeBtn = document.getElementById('btn-remove-logo');
+      const hasLogo = !!(pendingSchoolLogo && pendingSchoolLogo.trim() !== '');
+      if (img) img.src = hasLogo ? pendingSchoolLogo : DEFAULT_SCHOOL_LOGO;
+      if (status) status.textContent = hasLogo
+        ? 'Logo sekolah terpasang. Klik Simpan Pengaturan untuk menerapkan.'
+        : 'Belum upload logo — memakai logo standar.';
+      if (removeBtn) removeBtn.classList.toggle('hidden', !hasLogo);
+    }
+
+    window.previewSettingsLogo = function(url) {
+      pendingSchoolLogo = (url || '').trim();
+      updateSchoolLogoPreview();
+    };
+
+    window.removeSchoolLogo = function() {
+      pendingSchoolLogo = '';
+      const urlInput = document.getElementById('set-school-logo');
+      if (urlInput) urlInput.value = '';
+      updateSchoolLogoPreview();
+      showToast('Logo dihapus, kembali ke logo standar. Klik Simpan Pengaturan.', 'info');
+    };
+
+    window.handleSchoolLogoUpload = function(input) {
+      const file = input.files && input.files[0];
+      input.value = '';
+      if (!file) return;
+      if (!file.type.startsWith('image/')) {
+        showToast('File harus berupa gambar logo.', 'error');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          let size = Math.min(512, Math.max(img.width, img.height));
+          let dataUrl = '';
+          while (size >= 96) {
+            const scale = size / Math.max(img.width, img.height);
+            const canvas = document.createElement('canvas');
+            canvas.width = Math.max(1, Math.round(img.width * scale));
+            canvas.height = Math.max(1, Math.round(img.height * scale));
+            canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+            dataUrl = canvas.toDataURL('image/png');
+            if (dataUrl.length <= 650000) break;
+            size = Math.round(size * 0.75);
+          }
+          pendingSchoolLogo = dataUrl;
+          const urlInput = document.getElementById('set-school-logo');
+          if (urlInput) urlInput.value = '';
+          updateSchoolLogoPreview();
+          showToast('Logo berhasil diupload. Klik Simpan Pengaturan untuk menerapkan.', 'success');
+        };
+        img.onerror = () => showToast('Gambar logo tidak bisa dibaca.', 'error');
+        img.src = reader.result;
+      };
+      reader.onerror = () => showToast('File logo gagal dibaca.', 'error');
+      reader.readAsDataURL(file);
     };
 
     window.saveSettings = async function(e) {
@@ -3105,7 +3215,7 @@
       const payload = {
         appName: document.getElementById('set-app-name').value.trim(),
         schoolName: document.getElementById('set-school-name').value.trim(),
-        schoolLogo: document.getElementById('set-school-logo').value.trim(),
+        schoolLogo: pendingSchoolLogo !== null ? pendingSchoolLogo : document.getElementById('set-school-logo').value.trim(),
         schoolAddress: document.getElementById('set-school-address').value.trim(),
         principalName: document.getElementById('set-principal-name').value.trim(),
         principalNip: document.getElementById('set-principal-nip').value.trim()
@@ -3242,25 +3352,25 @@
 <styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
 <numFmts count="0"/>
 <fonts count="8">
-<font><name val="Calibri"/><color rgb="FF3D2C24"/><sz val="11"/></font>
+<font><name val="Calibri"/><color rgb="FF2E2440"/><sz val="11"/></font>
 <font><name val="Calibri"/><b/><color rgb="FFFFFFFF"/><sz val="16"/></font>
 <font><name val="Calibri"/><i/><color rgb="FFFFFFFF"/><sz val="10"/></font>
-<font><name val="Calibri"/><b/><color rgb="FF3D2C24"/><sz val="14"/></font>
+<font><name val="Calibri"/><b/><color rgb="FF2E2440"/><sz val="14"/></font>
 <font><name val="Calibri"/><color rgb="FF6B5D52"/><sz val="10"/></font>
 <font><name val="Calibri"/><b/><color rgb="FFFFFFFF"/><sz val="11"/></font>
-<font><name val="Calibri"/><b/><color rgb="FF3D2C24"/><sz val="11"/></font>
+<font><name val="Calibri"/><b/><color rgb="FF2E2440"/><sz val="11"/></font>
 <font><name val="Calibri"/><i/><color rgb="FF8A7B6D"/><sz val="9"/></font>
 </fonts>
 <fills count="9">
 <fill><patternFill patternType="none"/></fill>
 <fill><patternFill patternType="gray125"/></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FF689F95"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFF5A888"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFF7F2E9"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFFFFDF9"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FF6FBF8A"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFF7B8A8"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFF6F1FA"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFFFFEFC"/></patternFill></fill>
 <fill><patternFill patternType="solid"><fgColor rgb="FFF5B851"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFE2ECE9"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFF08A6C"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFE9E2FB"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFF49B8A"/></patternFill></fill>
 </fills>
 <borders count="2">
 <border><left/><right/><top/><bottom/><diagonal/></border>
@@ -3582,7 +3692,7 @@
       const tbody = document.getElementById('users-table-body');
       if (!tbody) return;
       tbody.innerHTML = state.users.length === 0 ? `<tr><td colspan="6" class="py-8 text-center text-xs text-clay-textMuted">Belum ada akun guru.</td></tr>` : state.users.map(u => `
-        <tr class="hover:bg-[#FBF7F0]">
+        <tr class="hover:bg-[#FBF6F1]">
           <td class="py-3 px-4 font-bold">${escapeHtml(u.nama)}</td>
           <td class="py-3 px-4 font-mono">${escapeHtml(u.nip)}</td>
           <td class="py-3 px-4">${escapeHtml(u.mapel)}</td>
@@ -3657,7 +3767,7 @@
       const container = document.getElementById('toast-container');
       if (!container) return;
       const el = document.createElement('div');
-      const colors = { success: 'bg-[#689F95] text-white', error: 'bg-[#F08A6C] text-white', info: 'bg-[#3D2C24] text-white' };
+      const colors = { success: 'bg-[#6FBF8A] text-white', error: 'bg-[#9B7EDE] text-white', info: 'bg-[#2E2440] text-white' };
       el.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-lg text-xs font-bold flex items-center gap-2 ${colors[type] || colors.info}`;
       el.innerHTML = `<span>${escapeHtml(msg)}</span>`;
       container.appendChild(el);
