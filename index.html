@@ -335,7 +335,8 @@
       .overflow-x-auto, .overflow-auto { -webkit-overflow-scrolling: touch; max-width: 100%; }
       table th, table td { padding-left: 0.55rem; padding-right: 0.55rem; font-size: 0.75rem; }
       input, select, textarea { font-size: 13px !important; font-weight: 500 !important; }
-      input[type="date"] { min-width: 0; }
+      input[type="date"] { min-width: 0; -webkit-appearance: none; appearance: none; }
+      #form-jurnal-tanggal, #form-jurnal-jam { width: 100% !important; min-width: 0 !important; max-width: 100% !important; box-sizing: border-box; height: 42px; }
       button, label[for="set-logo-file"] { min-height: 40px; }
       #mobile-nav .nav-btn-mob { min-height: 44px; }
       #modal-backdrop { padding: 0.75rem; align-items: flex-start; }
@@ -1483,8 +1484,8 @@
         </div>
         <form onsubmit="window.saveJurnal(event)" class="space-y-3.5">
           <input type="hidden" id="form-jurnal-id" />
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            <div class="min-w-0">
+          <div class="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] sm:grid-cols-3 gap-3">
+            <div class="min-w-0 overflow-hidden">
               <label class="block text-xs font-bold text-clay-textBody mb-1">Tanggal</label>
               <input type="date" id="form-jurnal-tanggal" required class="w-full min-w-0 max-w-full box-border clay-input px-2.5 py-2 text-xs sm:text-sm" style="height:42px" />
             </div>
