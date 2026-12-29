@@ -334,7 +334,7 @@
       .clay-card, .clay-card-sage, .clay-card-peach, .clay-card-butter, .clay-card-sky { border-radius: 1.35rem; }
       .overflow-x-auto, .overflow-auto { -webkit-overflow-scrolling: touch; max-width: 100%; }
       table th, table td { padding-left: 0.55rem; padding-right: 0.55rem; font-size: 0.75rem; }
-      input, select, textarea { font-size: 16px !important; }
+      input, select, textarea { font-size: 13px !important; font-weight: 500 !important; }
       button, label[for="set-logo-file"] { min-height: 40px; }
       #mobile-nav .nav-btn-mob { min-height: 44px; }
       #modal-backdrop { padding: 0.75rem; align-items: flex-start; }
@@ -1257,10 +1257,10 @@
     </main>
 
     <!-- Tombol garis 3 (mode menu kiri atas / kanan atas, khusus mobile) -->
-    <button id="mobile-menu-toggle" type="button" onclick="window.toggleMobileMenu()" title="Menu" class="hidden md:!hidden fixed top-3 left-3 z-[60] w-11 h-11 rounded-2xl clay-btn-primary items-center justify-center shadow-xl">
+    <button id="mobile-menu-toggle" type="button" onclick="window.toggleMobileMenu()" title="Menu" class="hidden md:!hidden fixed top-3 left-3 z-[80] w-11 h-11 rounded-2xl clay-btn-primary items-center justify-center shadow-xl">
       <i id="mobile-menu-toggle-icon" class="ph-bold ph-list text-xl"></i>
     </button>
-    <div id="mobile-nav-overlay" onclick="window.closeMobileMenu()" class="hidden fixed inset-0 z-30 bg-stone-900/35 backdrop-blur-[2px] md:hidden"></div>
+    <div id="mobile-nav-overlay" onclick="window.closeMobileMenu()" class="hidden fixed inset-0 z-[65] bg-stone-900/35 backdrop-blur-[2px] md:hidden"></div>
 
     <!-- MOBILE NAVIGATION (posisi mengikuti Pengaturan) -->
     <nav id="mobile-nav" class="md:hidden fixed bottom-3 left-2 right-2 z-40 clay-sidebar rounded-full px-1.5 py-1.5 flex flex-nowrap items-stretch justify-center gap-0.5 shadow-xl border border-white/70">
@@ -2100,9 +2100,9 @@
         if (pos === 'bawah') {
           nav.className = 'md:hidden fixed bottom-3 left-2 right-2 z-40 clay-sidebar rounded-full px-1.5 py-1.5 flex flex-nowrap items-stretch justify-center gap-0.5 shadow-xl border border-white/70';
         } else if (pos === 'kiri-atas') {
-          nav.className = 'md:hidden fixed top-0 left-0 bottom-0 z-40 clay-sidebar rounded-r-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-r border-white/70 overflow-y-auto -translate-x-full';
+          nav.className = 'md:hidden fixed top-0 left-0 bottom-0 z-[70] clay-sidebar rounded-r-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-r border-white/70 overflow-y-auto -translate-x-full';
         } else {
-          nav.className = 'md:hidden fixed top-0 right-0 bottom-0 z-40 clay-sidebar rounded-l-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-l border-white/70 overflow-y-auto translate-x-full';
+          nav.className = 'md:hidden fixed top-0 right-0 bottom-0 z-[70] clay-sidebar rounded-l-[28px] w-[248px] px-3 py-4 pt-[72px] flex flex-col items-stretch justify-start gap-1 shadow-xl border-l border-white/70 overflow-y-auto translate-x-full';
         }
       }
       if (nav && !currentUser) nav.classList.add('hidden');
@@ -2151,6 +2151,7 @@
 
     window.navigate = function(viewName) {
       window.closeMobileMenu();
+      if (window.closeAllModals) window.closeAllModals();
       currentView = viewName;
       const views = ['dashboard', 'kelas', 'siswa', 'absen', 'nilai', 'jurnal', 'rapor', 'mapel', 'users', 'settings'];
       const titles = {
